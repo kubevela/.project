@@ -39,7 +39,10 @@ package_managers:
   helm: "https://kubevela.github.io/charts"
 
 social:
-  twitter: "https://twitter.com/oam_dev"
+  twitter: "https://x.com/kubevela"
+  linkedin: "https://www.linkedin.com/company/kubevela"
+  youtube: "https://www.youtube.com/@KubeVela"
+  slack: "https://cloud-native.slack.com/archives/C01BLQ3HTJA"
 
 security:
   policy:
